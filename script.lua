@@ -8,7 +8,7 @@ local REPORT_RE = ReplicatedStorage:WaitForChild("AntiCheatReport")
 local FETCH_RF = ReplicatedStorage:WaitForChild("AntiCheatFetchReport")
 
 local ADMIN_IDS = {
-    [12345678] = true, -- replace with real admin id(s)
+    [1421087116] = true, -- replace with real admin id(s)
 }
 
 local MAX_REMOTE_PER_SEC = 8 -- threshold for rapid remote calls
